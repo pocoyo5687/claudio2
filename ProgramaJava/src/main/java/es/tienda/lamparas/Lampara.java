@@ -8,6 +8,9 @@ public final class Lampara {
         TECHO
     }
 
+
+
+    
     private final double alto;
     private final double ancho;
     private final double profundidad;
